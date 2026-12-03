@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez Riad Atlas, un séjour authentique au cœur du Maroc. Consultez nos chambres et réservez votre séjour.">
+  <title>Riad Atlas — Séjour authentique au Maroc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">✦</span><span>RIAD <b>ATLAS</b><small>MAISON D’HÔTES</small></span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    <nav class="nav">
+      <a href="#accueil">Accueil</a><a href="#chambres">Nos chambres</a><a href="#experience">L’expérience</a><a href="#contact">Contact</a>
+      <a class="nav-cta" href="#reservation">Réserver</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">L’HOSPITALITÉ MAROCAINE, AUTREMENT</p>
+        <h1>Un lieu à part.<br><em>Un séjour inoubliable.</em></h1>
+        <p class="hero-copy">Découvrez le charme d’un riad traditionnel, entre élégance, calme et authenticité.</p>
+        <a class="btn btn-gold" href="#chambres">Découvrir nos chambres <span>→</span></a>
+      </div>
+      <div class="hero-note"><span>✦</span> Une parenthèse au cœur du Maroc</div>
+    </section>
+
+    <section class="intro section" id="experience">
+      <div class="intro-photo"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Salon élégant aux matières naturelles"></div>
+      <div class="intro-text">
+        <p class="eyebrow">BIENVENUE CHEZ VOUS</p>
+        <h2>L’art de recevoir<br><em>à la marocaine.</em></h2>
+        <p>Profitez d’un cadre chaleureux où l’architecture traditionnelle rencontre le confort moderne. Chaque détail est pensé pour faire de votre séjour un beau souvenir.</p>
+        <div class="features"><span>✦ Accueil chaleureux</span><span>✦ Décoration authentique</span><span>✦ Confort & tranquillité</span></div>
+      </div>
+    </section>
+
+    <section class="rooms section" id="chambres">
+      <div class="section-heading">
+        <div><p class="eyebrow">NOS HÉBERGEMENTS</p><h2>Choisissez votre <em>chambre.</em></h2></div>
+        <p>Des espaces uniques, adaptés à vos envies et à votre budget.</p>
+      </div>
+      <div class="room-grid" id="room-list"></div>
+    </section>
+
+    <section class="quote-band">
+      <p class="eyebrow light">VOTRE SÉJOUR COMMENCE ICI</p>
+      <h2>Le Maroc se découvre aussi<br><em>dans ses maisons.</em></h2>
+      <a class="btn btn-outline" href="#reservation">Planifier mon séjour</a>
+    </section>
+
+    <section class="booking section" id="reservation">
+      <div class="booking-info">
+        <p class="eyebrow">RÉSERVATION</p>
+        <h2>Réservez votre<br><em>prochaine escapade.</em></h2>
+        <p>Remplissez le formulaire. Notre équipe vous contactera pour confirmer la disponibilité et les détails de votre séjour.</p>
+        <div class="contact-line"><span>☎</span><div><small>TÉLÉPHONE</small><a id="phone-link" href="tel:+212600000000">+212 6 00 00 00 00</a></div></div>
+        <div class="contact-line"><span>◉</span><div><small>WHATSAPP</small><a id="whatsapp-link" target="_blank" rel="noopener">Écrivez-nous sur WhatsApp</a></div></div>
+        <div class="contact-line"><span>⌖</span><div><small>ADRESSE</small><p id="address-text">Médina, Fès, Maroc</p></div></div>
+      </div>
+      <form id="booking-form" class="booking-form">
+        <h3>Demande de réservation</h3>
+        <div class="form-row"><label>Nom complet<input name="name" required placeholder="Votre nom"></label><label>Téléphone<input name="phone" required type="tel" placeholder="+212 ..."></label></div>
+        <label>Adresse e-mail<input name="email" type="email" placeholder="nom@exemple.com"></label>
+        <label>Chambre souhaitée<select name="room" id="room-select" required><option value="">Choisir une chambre</option></select></label>
+        <div class="form-row"><label>Arrivée<input name="checkin" type="date" required></label><label>Départ<input name="checkout" type="date" required></label></div>
+        <div class="form-row"><label>Adultes<input name="guests" type="number" min="1" max="8" value="2" required></label><label>Enfants<input name="children" type="number" min="0" max="8" value="0"></label></div>
+        <label>Message (facultatif)<textarea name="message" rows="3" placeholder="Une demande particulière ?"></textarea></label>
+        <button class="btn btn-dark" type="submit">Envoyer ma demande <span>→</span></button>
+        <p class="form-note">Votre réservation sera confirmée après validation par notre équipe.</p>
+        <div id="form-feedback" class="feedback" role="status"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main"><a class="brand brand-footer" href="#"><span class="brand-mark">✦</span><span>RIAD <b>ATLAS</b><small>MAISON D’HÔTES</small></span></a><p>Une adresse de charme pour vivre le Maroc autrement.</p><div class="footer-links"><a href="#chambres">Chambres</a><a href="#reservation">Réservation</a><a href="admin.html">Administration</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Riad Atlas. Tous droits réservés.</span><span>Fait avec soin au Maroc</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
